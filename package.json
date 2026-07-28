@@ -1,0 +1,71 @@
+{
+  "name": "wp-to-lexical",
+  "version": "1.0.0",
+  "description": "Export WordPress posts/pages to Payload CMS Lexical JSON, including inline images",
+  "main": "./dist/index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server/index.js",
+    "dev:server": "tsx src/server/index.ts",
+    "dev:cli": "tsx src/cli/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "wordpress",
+    "payload",
+    "lexical",
+    "cms",
+    "migration",
+    "export",
+    "html"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "wp-to-lexical": "./dist/cli/index.js"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    ".cursor/skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mag-dot/wp-to-lexical.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mag-dot/wp-to-lexical/issues"
+  },
+  "homepage": "https://github.com/mag-dot/wp-to-lexical#readme",
+  "dependencies": {
+    "@payloadcms/richtext-lexical": "^3.82.1",
+    "graphql": "^16.8.1",
+    "jsdom": "^28.0.0",
+    "payload": "^3.82.1"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^24.12.3",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.6"
+  }
+}
