@@ -1,8 +1,17 @@
 # wp-to-lexical
 
-Export WordPress posts and pages to **Payload CMS Lexical** JSON — including **inline images** and featured media.
+**WordPress content migration tool** — export all posts, pages, and media out of WordPress so you can move to another CMS.
 
-Built from the LexGo Academy WP → Payload migration. Works as:
+If you are leaving WordPress for Payload, Sanity, Contentful, Strapi, or a custom headless stack, this CLI and HTTP service pulls your site via the WP REST API, cleans Elementor/classic HTML, downloads **inline images** and featured media, and writes portable JSON (plus Payload Lexical when you need it).
+
+Use it when you need to:
+
+- Migrate an entire WordPress site to another CMS without losing body content or images
+- Export WP posts and pages (including Elementor layouts) as clean HTML + downloaded media
+- Convert WordPress HTML into **Payload CMS Lexical** rich text with upload nodes
+- Run a one-off migration or a repeatable export service in CI
+
+Built from a production LexGo Academy WP → Payload migration. Ships as:
 
 - **CLI** — write an export directory (`manifest.json`, `documents/*.json`, `media/**`)
 - **HTTP service** — `POST /export` returns Lexical + base64 media

@@ -1,7 +1,7 @@
 {
   "name": "wp-to-lexical",
   "version": "1.0.0",
-  "description": "Export WordPress posts/pages to Payload CMS Lexical JSON, including inline images",
+  "description": "WordPress content migration tool: export posts, pages, and inline images out of WP to another CMS (Payload Lexical, clean HTML, media files).",
   "main": "./dist/index.js",
   "directories": {
     "test": "test"
@@ -17,10 +17,16 @@
   },
   "keywords": [
     "wordpress",
+    "wordpress-migration",
+    "migrate-wordpress",
+    "wordpress-export",
+    "cms-migration",
+    "headless-cms",
     "payload",
+    "payload-cms",
     "lexical",
-    "cms",
-    "migration",
+    "elementor",
+    "content-migration",
     "export",
     "html"
   ],
